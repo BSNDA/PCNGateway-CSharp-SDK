@@ -1,6 +1,5 @@
 ﻿using bsn_sdk_csharp.Lib;
 using bsn_sdk_csharp.ETH;
-using bsn_sdk_csharp.Lib;
 using bsn_sdk_csharp.SM2;
 using Nethereum.ABI.Model;
 using Org.BouncyCastle.Math;

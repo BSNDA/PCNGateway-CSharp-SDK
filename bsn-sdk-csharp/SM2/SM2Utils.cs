@@ -158,22 +158,6 @@ namespace bsn_sdk_csharp.SM2
             signer.BlockUpdate(macdata, 0, macdata.Length);
             byte[] sign = signer.GenerateSignature();
             return sign;
-            Asn1Sequence sequence = Asn1Sequence.GetInstance(sign);
-            DerInteger r = (DerInteger)sequence[0];
-            DerInteger s = (DerInteger)sequence[1];
-
-            BigInteger[] bigs = new BigInteger[] { r.Value, s.Value };
-
-            byte[] bs;
-            using (MemoryStream ms = new MemoryStream())
-            {
-                DerSequenceGenerator seq = new DerSequenceGenerator(ms);
-                seq.AddObject(new DerInteger(bigs[0]));
-                seq.AddObject(new DerInteger(bigs[1]));
-                seq.Close();
-                bs = ms.ToArray();
-            }
-            return bs;
         }
         /// <summary>
         /// Hash the signed data
