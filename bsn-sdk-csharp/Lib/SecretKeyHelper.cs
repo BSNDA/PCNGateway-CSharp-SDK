@@ -74,7 +74,7 @@ namespace bsn_sdk_csharp.Lib
                 byte[] resultArray = cTransform.TransformFinalBlock(toEncryptArray, 0, toEncryptArray.Length);
                 return Convert.ToBase64String(resultArray, 0, resultArray.Length);
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return null;
             }
@@ -100,7 +100,7 @@ namespace bsn_sdk_csharp.Lib
                 byte[] resultArray = cTransform.TransformFinalBlock(toEncryptArray, 0, toEncryptArray.Length);
                 return Encoding.UTF8.GetString(resultArray);
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return null;
             }

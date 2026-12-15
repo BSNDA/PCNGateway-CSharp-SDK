@@ -54,7 +54,7 @@ namespace bsn_sdk_csharp.Ecdsa
                 fs.Close();
                 return true;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return false;
             }
@@ -82,7 +82,7 @@ namespace bsn_sdk_csharp.Ecdsa
                 fs.Close();
                 return true;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return false;
             }
